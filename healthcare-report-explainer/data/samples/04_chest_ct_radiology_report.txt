@@ -1,0 +1,15 @@
+Patient Age: 61 years
+Sex: Female
+Examination: CT Chest with Contrast
+Date: 2026-12-04
+
+INDICATION: Persistent cough for 6 weeks.
+
+FINDINGS:
+Lungs and Pleura: There is a 1.4 cm spiculated pulmonary nodule in the right upper lobe. No pneumothorax or pleural effusion is present. Negative for pulmonary embolism in the main and lobar pulmonary arteries.
+Heart and Mediastinum: Heart size is normal. Mild thoracic spine degenerative changes noted.
+
+IMPRESSION:
+1. 1.4 cm spiculated pulmonary nodule in the right upper lobe, suspicious for malignancy; urgent pulmonology follow-up and PET/CT correlation recommended.
+2. No acute pulmonary embolism, pneumothorax, or pleural effusion.
+3. Mild degenerative changes of the thoracic spine.

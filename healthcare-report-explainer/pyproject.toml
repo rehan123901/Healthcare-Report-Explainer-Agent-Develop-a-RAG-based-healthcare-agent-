@@ -1,0 +1,9 @@
+[project]
+name = "healthcare-report-explainer"
+version = "1.0.0"
+description = "RAG-based Healthcare Report Explainer Agent with a separate Doctor Consultation Flagging Agent"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
